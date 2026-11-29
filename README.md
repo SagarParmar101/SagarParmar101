@@ -47,5 +47,5 @@ A 15-check data audit in Excel, then two Tableau dashboards on 140,904 used-car 
 ## 🤝 Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sagar-parmar2025)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:parmarsagar10101@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?logo=cloudflarepages&logoColor=white)](https://sagarparmar.pages.dev/)
