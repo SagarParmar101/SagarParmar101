@@ -1,68 +1,51 @@
 # 👋 Hi, I'm Sagar Parmar
 
-**Data Analyst | Data Scientist**
+**Data Analyst** · MSc Physics graduate · Ahmedabad, India
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00F700&center=true&width=435&lines=Data+Analysis;SQL+Optimization;Python+Automation;Building+Data+Insights!)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2563EB&center=true&width=560&lines=Data+cleaning+in+Python;SQL+analysis;Dashboards+in+Looker+Studio+and+Tableau;Turning+data+into+clear+answers)
 
-I transform data into actionable insights using Python, SQL, and data visualization tools.
+I clean data in Python, query it in SQL and present it in dashboards. Every project below has a live dashboard, the code, and a README that lists its limits.
 
 ---
 
 ## 🛠️ Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoft-excel&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![Power Bi](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=Tableau&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat&logo=duckdb&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoft-excel&logoColor=white)
+![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=flat&logo=looker&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 ---
 
-## 📊 Featured Projects
+## 📊 Projects
 
-### 🏆 Indian Car Sales Dashboard
-**[Repository](https://github.com/SagarParmar101/indian-used-car-listings-dashboard)**
+### 🏆 India Used-Car Listings Dashboard
 
-Dashboard Demo 
 <img width="1210" height="822" alt="Indian_Car_sales_dahboards" src="https://github.com/user-attachments/assets/c148c67b-96cd-4951-aeed-666fb3b9367d" />
 
-Analyzed 23 years of Indian automotive market data | Identified brand performance trends, regional sales patterns | **Tools:** Excel, PivotTables, PivotCharts, Tableau
+A 15-check data audit in Excel, then two Tableau dashboards on 140,904 used-car listings (2000–2023). Finds that 1st-owner cars list at about 2.3x the price of 3rd+ owner cars. The audit also shows the data is likely synthetic, and the README says so.
+
+**Tools:** Excel, Tableau · [Live dashboard](https://public.tableau.com/app/profile/sagar.parmar2316/viz/IndiaUsed-CarListingsDashboard/Overview) · [Code](https://github.com/SagarParmar101/indian-used-car-listings-dashboard)
 
 ---
 
-### Other Notable Projects
+### More projects
 
-| Project | Description | Tools |
-|---------|-------------|-------|
-| **[COVID-19 Data Analysis](https://github.com/SagarParmar101/COVID-19-Data-Analysis-Visualization-Project)** | Comprehensive end-to-end analysis of global pandemic data | Python, SQL, Power BI |
-| **[Customer Shopping Pattern](https://github.com/SagarParmar101/Customer-Shopping-Pattern-Dashboard)** | Interactive dashboard analyzing customer behavior | Excel, PivotTables, Power BI |
-
----
-
-## 📈 GitHub Stats
-
-![](https://github-readme-stats.vercel.app/api?username=SagarParmar101&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=SagarParmar101&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=SagarParmar101&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-
-
-<!--
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=SagarParmar101&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+| Project | What it shows | Tools | Links |
+|---------|---------------|-------|-------|
+| **COVID-19 Global Data Analysis** | 197 countries, 676.6M reported cases. The US is 1st by total cases but 28th per million people. | Python, SQL (DuckDB), Looker Studio | [Dashboard](https://datastudio.google.com/reporting/55d33dd0-ae73-47d7-9ee3-1f4ecbe86015) · [Code](https://github.com/SagarParmar101/COVID-19-Data-Analysis-Visualization-Project) |
+| **Customer Shopping Patterns** | 99,457 transactions from 10 Istanbul malls. 3 categories bring 95% of revenue but only 50% of units. | Python, SQL (DuckDB), Looker Studio | [Dashboard](https://datastudio.google.com/reporting/af819c05-980e-4ca0-a085-7312c2a706af) · [Code](https://github.com/SagarParmar101/Customer-Shopping-Pattern-Dashboard) |
 
 ---
-[![](https://visitcount.itsvg.in/api?id=SagarParmar101&icon=0&color=0)](https://visitcount.itsvg.in)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SagarParmar101&layout=compact&theme=radical)
-
----
--->
 
 ## 🤝 Connect
 
-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sagar-parmar2025)
-- [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:parmarsagar10101)
-- 🌐 **Portfolio:** [https://sagarparmar.pages.dev/]
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sagar-parmar2025)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?logo=cloudflarepages&logoColor=white)](https://sagarparmar.pages.dev/)
